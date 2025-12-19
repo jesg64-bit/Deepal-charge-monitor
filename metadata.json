@@ -1,0 +1,7 @@
+{
+  "name": "Deepal S07 Charge Monitor",
+  "description": "Calculadora de carga avanzada para el Deepal S07, con estimaciones precisas basadas en voltajes variables y alarmas de objetivo de carga.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
